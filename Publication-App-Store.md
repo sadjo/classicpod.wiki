@@ -7,6 +7,12 @@ la variable du dépôt `APPSTORE_ENABLED` à `true`.
 Distribution* du kit Spotify puis de l'app → envoi à App Store Connect (TestFlight). La soumission à la relecture se
 fait ensuite dans App Store Connect.
 
+## À chaque version
+
+1. Compléter `CHANGELOG.md` (nouveautés, améliorations, corrections) : il sert aussi au texte « Nouveautés » de la
+   version dans App Store Connect.
+2. Passer `CFBundleShortVersionString` à la nouvelle version, publier, puis lancer le workflow (étiquette `vX.Y`).
+
 ## Secrets du dépôt
 
 | Secret | Contenu |
