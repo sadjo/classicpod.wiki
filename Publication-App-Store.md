@@ -24,7 +24,7 @@ fait ensuite dans App Store Connect.
 
 ## Fiche App Store Connect
 
-- URL d'assistance : https://sadjo.github.io/classicpod/assistance.html
-- Politique de confidentialité : https://sadjo.github.io/classicpod/confidentialite.html
+- URL d'assistance : https://sadjo.github.io/classicpod/fr/assistance.html
+- Politique de confidentialité : https://sadjo.github.io/classicpod/fr/confidentialite.html
 - Confidentialité de l'app : aucune donnée collectée (voir `ios/Resources/PrivacyInfo.xcprivacy`).
 - Chiffrement : exempté (`ITSAppUsesNonExemptEncryption = false`).

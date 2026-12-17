@@ -1,8 +1,8 @@
 # ClassicPod — wiki technique
 
 Ce wiki s'adresse à ceux qui veulent comprendre, compiler ou publier ClassicPod.
-Pour **utiliser** l'app, voir le [mode d'emploi](https://sadjo.github.io/classicpod/documentation.html) et
-l'[assistance](https://sadjo.github.io/classicpod/assistance.html).
+Pour **utiliser** l'app, voir le [mode d'emploi](https://sadjo.github.io/classicpod/fr/documentation.html) et
+l'[assistance](https://sadjo.github.io/classicpod/fr/assistance.html).
 
 - [[Compiler et tester|Compiler-et-tester]] : xtool, Linux ou macOS, tests du cœur, installation sur l'iPhone.
 - [[Android|Android]] : app Kotlin / Compose, compilation dans Docker, émulateur, publication sur Google Play.
